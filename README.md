@@ -1,22 +1,35 @@
-" **LLM_municipality_chatbot**"
+# THEO – AI-Powered Municipal Chatbot
 
-This repository contains the source code, documentation, and resources for an AI-driven chatbot designed to enhance public service delivery for rural municipalities in South Africa. The project implements a Large Language Model (LLM) chatbot that can interact with citizens through municipal websites, providing information, answering queries, and assisting with service requests.
+**An LLM-powered conversational chatbot developed to improve access to municipal information and public services in Bushbuckridge Local Municipality, Mpumalanga, South Africa.**
 
+## System Preview
 
-The project is part of a research initiative titled:
-**“A Framework for AI-Driven Public Service Delivery: Integrating LLM Chatbots into Rural Municipality Websites in South Africa.”**
+![THEO Municipal Chatbot](screenshots/theo-homepage.png)
 
+## Project Overview
 
-Key Features:
-•	Citizen Interaction: Enables residents to access municipal services and information via a conversational interface.
+THEO is an AI-powered municipal chatbot developed as part of a research project investigating the application of Large Language Models (LLMs) in improving public service delivery in rural municipalities in South Africa.
 
-•	AI-Powered Responses: Uses a Large Language Model to understand and respond to diverse queries in a natural, context-aware manner.
+The system focuses on Bushbuckridge Local Municipality in Mpumalanga. It provides citizens with a conversational interface through which they can ask questions and access information relating to municipal services and public administration.
 
-•	Framework for Deployment: Includes guidelines for integrating chatbots into rural municipal websites to improve accessibility and efficiency.
+THEO uses the OpenAI API to process user queries and generate conversational responses. The application integrates Firebase for storing chat messages and includes a Retrieval-Augmented Generation (RAG) implementation to explore the retrieval of relevant information from municipal documents.
 
-•	Scalable & Adaptable: Designed to be extended for different municipalities and service types.
+The project demonstrates how artificial intelligence and conversational technologies can make municipal information more accessible and improve communication between citizens and local government.
 
+## Key Features
 
-This project demonstrates how AI and LLM technologies can bridge the digital service gap in rural areas, fostering transparency, efficiency, and citizen engagement.
+- **Citizen Interaction:** Enables residents to access municipal services and information through a conversational interface.
+- **AI-Powered Responses:** Uses a Large Language Model to understand and respond to user queries.
+- **Retrieval-Augmented Generation:** Explores retrieving relevant information from municipal documents to support responses.
+- **Firebase Integration:** Supports the storage of chatbot conversations.
+- **Scalable and Adaptable:** Designed around a framework that can be extended to different municipalities and service types.
 
+## Research Project
 
+**Research Title:**
+
+*A Framework for AI-Driven Public Service Delivery: Integrating LLM Chatbots into Rural Municipality Websites in South Africa.*
+
+**Research Context:** Bushbuckridge Local Municipality, Mpumalanga, South Africa.
+
+**Project Status:** Fully developed and functional research system.
