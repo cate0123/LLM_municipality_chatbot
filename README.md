@@ -24,6 +24,17 @@ The project demonstrates how artificial intelligence and conversational technolo
 - **Firebase Integration:** Supports the storage of chatbot conversations.
 - **Scalable and Adaptable:** Designed around a framework that can be extended to different municipalities and service types.
 
+## Development Tools & Technologies
+
+| Category | Technologies |
+|---|---|
+| Programming Languages | Python, JavaScript |
+| Frontend Development | HTML, CSS, JavaScript |
+| Backend Development | Python, Flask |
+| Database & Storage | Firebase |
+| Package Management | pip, npm (Node.js) |
+| Runtime Environment | Node.js |
+
 ## Research Project
 
 **Research Title:**
